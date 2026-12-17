@@ -5,21 +5,21 @@ import { useRef, useState } from "react";
 
 const experiences = [
   {
-  id: "juntrax",
-  company: "Juntrax Solutions",
-  shortName: "Juntrax",
-  role: "Software Engineer (Full Stack)",
-  period: "Oct 2026 – Dec 2026",
-  url: "#",
-  points: [
-    "Independently designed and developed the HRMS Offboarding module using React.js, TypeScript, Material UI, Node.js, Express.js, and MongoDB, supporting employee resignation, managerial approval, rejection, and termination workflows",
-    "Developed scalable REST APIs and MongoDB schemas for offboarding requests, status transitions, business rule validations, and activity logs",
-    "Engineered a Pending Actions API using MongoDB aggregation pipelines, consolidating data across 7+ HRMS modules to identify offboarding blockers beyond the employee's last working day",
-    "Built data-intensive employee and manager dashboards using MVVM architecture, reusable UI components, state management, and REST API integration",
-    "Implemented complex business logic, request validations, filtering, caching, and list virtualization to improve application performance, reliability, and maintainability",
-    "Owned end-to-end feature development, from requirement analysis and technical design to implementation, debugging, and cross-functional collaboration with product and QA teams",
-  ],
-},
+    id: "juntrax",
+    company: "Juntrax Solutions",
+    shortName: "Juntrax",
+    role: "Software Engineer (Full Stack)",
+    period: "Oct 2026 – Dec 2026",
+    url: "#",
+    points: [
+      "Independently designed and developed the HRMS Offboarding module using React.js, TypeScript, Material UI, Node.js, Express.js, and MongoDB, supporting employee resignation, managerial approval, rejection, and termination workflows",
+      "Developed scalable REST APIs and MongoDB schemas for offboarding requests, status transitions, business rule validations, and activity logs",
+      "Engineered a Pending Actions API using MongoDB aggregation pipelines, consolidating data across 7+ HRMS modules to identify offboarding blockers beyond the employee's last working day",
+      "Built data-intensive employee and manager dashboards using MVVM architecture, reusable UI components, state management, and REST API integration",
+      "Implemented complex business logic, request validations, filtering, caching, and list virtualization to improve application performance, reliability, and maintainability",
+      "Owned end-to-end feature development, from requirement analysis and technical design to implementation, debugging, and cross-functional collaboration with product and QA teams",
+    ],
+  },
   {
     id: "rinovea",
     company: "Rinovea Solutions",
